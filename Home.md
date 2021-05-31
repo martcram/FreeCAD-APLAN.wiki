@@ -6,6 +6,14 @@ Welcome to the FreeCAD-APLAN wiki!
 
 This workbench is developed in the context of the Ph.D. research: **Intention-based human-robot collaboration in assembly**.
 
+## Authors:
+[Martijn Cramer](https://www.kuleuven.be/wieiswie/en/person/00115998)
+
+See also the list of [contributors](https://github.com/martcram/FreeCAD-APLAN/graphs/contributors) who participated in this project.
+
+## License
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for more details.
+
 ## Acknowledgments
 * [KU Leuven](https://iiw.kuleuven.be/english/diepenbeek) @ Diepenbeek Campus
 * Automation, Computer vision and Robotics ([ACRO](https://iiw.kuleuven.be/onderzoek/acro)) research unit
