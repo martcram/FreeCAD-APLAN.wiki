@@ -12,7 +12,7 @@ This workbench is developed in the context of the Ph.D. research: **Intention-ba
 See also the list of [contributors](https://github.com/martcram/FreeCAD-APLAN/graphs/contributors) who participated in this project.
 
 ## License
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for more details.
+This project is licensed under the LGPL-2.1 license - see the [LICENSE](https://github.com/martcram/FreeCAD-APLAN/blob/main/LICENSE) file for more details.
 
 ## Acknowledgments
 * [KU Leuven](https://iiw.kuleuven.be/english/diepenbeek) @ Diepenbeek Campus
