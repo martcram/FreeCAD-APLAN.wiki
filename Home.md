@@ -1,4 +1,4 @@
-## <img align="left" src="https://github.com/martcram/FreeCAD-APLAN/blob/main/freecad/aplan_workbench/resources/workbench_icon.svg" alt="APLAN workbench icon" width="40"> Assembly PLANning workbench for FreeCAD
+## <img align="left" src="https://github.com/martcram/FreeCAD-APLAN/blob/main/Gui/Resources/icons/APLAN_Workbench.svg" alt="APLAN workbench icon" width="40"> Assembly PLANning workbench for FreeCAD
 
 Welcome to the FreeCAD-APLAN wiki!
 
